@@ -4,7 +4,7 @@ title: Terms of Use
 
 # Terms of Use
 
-**HonestMile – Mileage Tracker** · Last updated: November 28, 2026
+**HonestMile – Mileage Tracker** · Last updated: November 29, 2026
 
 By downloading or using HonestMile ("the app") you agree to these Terms of Use ("Terms") with **Hariom Paswan** ("we", "us", "Developer").
 
@@ -37,7 +37,7 @@ Automatic detection depends on your iPhone's GPS, location permission, battery s
 
 ### 5. Your data
 
-Your trips are stored only on your iPhone. You are responsible for keeping backups (**Settings › Data › Save a backup file**). We cannot recover data that is lost with a phone. See the [Privacy Policy](privacy).
+Your trips are stored on your iPhone and, while you are signed in to iCloud, backed up automatically to your own private iCloud. That backup depends on iCloud and is not guaranteed, so you are responsible for keeping your own backups too (**Settings › Data › Save a backup file**). We cannot see or recover your data. See the [Privacy Policy](privacy).
 
 ### 6. Maintenance, support and warranties
 

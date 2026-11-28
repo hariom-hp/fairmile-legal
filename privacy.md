@@ -4,9 +4,9 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**HonestMile – Mileage Tracker** · Last updated: November 28, 2026
+**HonestMile – Mileage Tracker** · Last updated: November 29, 2026
 
-This policy explains what HonestMile ("the app", operated by **Hariom Paswan**, "we", "us") does with your information. In short: there is no account and no HonestMile server. Your trips are stored only on your iPhone, and we never see them.
+This policy explains what HonestMile ("the app", operated by **Hariom Paswan**, "we", "us") does with your information. In short: there is no account and no HonestMile server. Your trips are stored on your iPhone and backed up to your own private iCloud, and we never see them.
 
 ### 1. What the app stores
 
@@ -16,7 +16,7 @@ To keep your mileage log, the app stores on your iPhone in private app storage:
 - **Settings:** country, mileage rate, distance unit, vehicle name, default business purpose, work-hours rule and reminder choice.
 - **App state:** whether you finished onboarding, a count of automatic trips this month (for the free plan limit) and whether HonestMile Pro is active.
 
-All of this stays on your iPhone using iOS file protection. We cannot see, access or recover it.
+All of this stays on your iPhone using iOS file protection, and trips and routes are also backed up to your own private iCloud (see section 3). We cannot see, access or recover any of it.
 
 ### 2. Location
 
@@ -53,7 +53,7 @@ Only what you explicitly choose to share or back up:
 
 ### 7. Keeping and deleting your data
 
-- Your data stays on your iPhone until you delete it.
+- Your data stays on your iPhone and in your private iCloud backup until you delete it.
 - Delete a single trip by opening it and tapping **Delete trip**.
 - Delete everything with **Settings › Data › Delete all data**. This also empties your iCloud backup.
 - Uninstalling the app removes your trips from the iPhone, but the iCloud backup stays in your iCloud so you can get your trips back. To remove it, use **Delete all data** before uninstalling, or iPhone **Settings › your name › iCloud › Manage Account Storage › HonestMile**.

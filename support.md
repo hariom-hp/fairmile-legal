@@ -36,7 +36,7 @@ iPhone Settings › your name › Subscriptions › HonestMile › Cancel Subscr
 Open the Pro screen and tap **Restore purchase**, while signed in with the same Apple ID.
 
 **How do I delete my data?**
-**Settings › Data › Delete all data**. Your data is stored only on your iPhone, so deleting the app also removes it.
+**Settings › Data › Delete all data**. This removes your trips from the iPhone and empties your iCloud backup. Deleting the app alone removes the trips from the iPhone but keeps the iCloud backup, so they come back if you reinstall.
 
 ### Legal
 
