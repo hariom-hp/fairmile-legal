@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**HonestMile – Mileage Tracker** · Last updated: November 29, 2026
+**HonestMile – Mileage Tracker** · Last updated: December 1, 2026
 
 This policy explains what HonestMile ("the app", operated by **Hariom Paswan**, "we", "us") does with your information. In short: there is no account and no HonestMile server. Your trips are stored on your iPhone and backed up to your own private iCloud, and we never see them.
 
@@ -21,7 +21,9 @@ All of this stays on your iPhone using iOS file protection, and trips and routes
 ### 2. Location
 
 - HonestMile uses your iPhone's location to detect drives, measure their distance and draw their route.
-- With **Always** permission, drives are recorded automatically even when the app is closed (iOS displays its system location indicator while recording). With **While Using**, you can still record trips with **Start Drive**. With location off, you can still add trips manually or import from CSV.
+- **Automatic detection is off until you turn it on** (Trips tab or Settings › Tracking). While it is off, HonestMile uses location only while you record a drive with **Start Drive** ("While Using" is enough).
+- When you turn Automatic detection on and allow **Always**, HonestMile uses location in the background, even when the app is closed: GPS turns on for a short check after your phone moves and stays on only while a drive is recorded (iOS shows its location indicator while recording). Turn it off at any time to stop all background location use.
+- With location off, you can still add trips manually or import from CSV.
 - Your location is never sent to us or any third-party ad/analytics server. You can change or turn off location access at any time in iPhone **Settings › HonestMile › Location**.
 
 ### 3. Apple services
